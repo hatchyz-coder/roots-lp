@@ -194,6 +194,39 @@
   }
   @media (prefers-color-scheme: dark){ .tag{color:var(--ink)} }
 
+  /* Personas */
+  .persona-grid{display:grid;gap:16px}
+  @media (min-width:860px){ .persona-grid{grid-template-columns:1fr 1fr;gap:18px} }
+  .persona{
+    background:var(--green-soft-2);border:1px solid var(--line);border-radius:16px;
+    padding:26px 22px;
+  }
+  .persona .p-for{font-size:13px;font-weight:800;letter-spacing:.08em;color:var(--green-dark);margin:0 0 10px}
+  .persona h3{margin:0 0 12px;font-size:18.5px;line-height:1.55;color:var(--navy)}
+  .persona .p-voice{margin:0 0 10px;font-size:15px;font-weight:700;color:var(--navy);line-height:1.7}
+  .persona p.body{margin:0;font-size:14.5px;color:var(--muted);line-height:1.85}
+
+  /* Change (before / goal) */
+  .ba-grid{display:grid;gap:14px}
+  .ba{display:grid;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface)}
+  @media (min-width:760px){ .ba{grid-template-columns:1fr 48px 1fr} }
+  .ba .ba-box{padding:20px 22px}
+  .ba .ba-box.after{background:var(--green-soft)}
+  .ba .ba-label{font-size:12.5px;font-weight:800;letter-spacing:.1em;margin:0 0 8px;color:var(--muted)}
+  .ba .after .ba-label{color:var(--green-dark)}
+  .ba h3{margin:0 0 6px;font-size:16px;color:var(--navy)}
+  .ba .ba-box p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.8}
+  .ba .ba-arrow{display:grid;place-items:center;font-size:20px;font-weight:800;color:var(--green-dark);padding:2px 0}
+  @media (max-width:759px){ .ba .ba-arrow{transform:rotate(90deg)} }
+  .change-note{margin:18px 0 0;font-size:13.5px;color:var(--muted)}
+
+  /* Mid CTA */
+  .mid-cta{padding-top:0}
+  .mid-cta .box{background:var(--green-soft);border-radius:16px;padding:32px 22px;text-align:center}
+  .mid-cta h2{margin-bottom:10px}
+  .mid-cta p{margin:0 auto 22px;max-width:540px;color:var(--green-deep);font-size:15px}
+  @media (prefers-color-scheme: dark){ .mid-cta p{color:var(--ink)} }
+
   /* Approach */
   .voices{display:grid;gap:12px;margin-bottom:30px}
   @media (min-width:760px){ .voices{grid-template-columns:repeat(3,1fr);gap:16px} }
@@ -345,6 +378,47 @@
     </div>
   </section>
 
+  <!-- ============ 2.5 立場別のお悩み ============ -->
+  <section class="personas" aria-labelledby="personas-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">立場別のお悩み</p>
+        <h2 id="personas-h">立場が違えば、<br />抱える悩みも違います</h2>
+        <p class="sec-lead">院長と事務長、それぞれの立場でよく聞かれる悩みと、ROOTSの支援の関わり方をご紹介します。ご自身の状況に近いものがあれば、ぜひご相談ください。</p>
+      </div>
+
+      <div class="persona-grid">
+        <article class="persona">
+          <p class="p-for">院長の方へ ― 事務長代行に興味がある</p>
+          <h3>事務長を雇う前に、「任せる」という選択肢を</h3>
+          <p class="p-voice">「採用のハードルは高い。でも、この負担を抱え続けるのも限界に近い」</p>
+          <p class="body">事務長の採用には、募集・選考・教育の時間と固定費がかかります。事務長代行・補佐は、事業計画の策定から人事・経理・広報、各部署の業務設計まで、運営業務を支援・代行する形です。「いきなり採用」ではなく、まずは業務を任せられる体制づくりからご相談いただけます。</p>
+        </article>
+
+        <article class="persona">
+          <p class="p-for">事務長の方へ ― 事務方が逼迫している</p>
+          <h3>すべてが一人に集中する体制を、変えたい</h3>
+          <p class="p-voice">「自分が休んだら、クリニックが止まってしまう」</p>
+          <p class="body">人事も経理も広報も、日々の調整ごとも一人で抱えている。業務が属人化すると、休みも取りにくく、引き継ぎの準備も進みません。ROOTSは事務長の補佐として入り、業務の分担や進め方の設計を含め、一人に依存しない運営体制づくりを支援します。</p>
+        </article>
+
+        <article class="persona">
+          <p class="p-for">院長の方へ ― 業務効率化を図りたい</p>
+          <h3>紙と電話と「いつものやり方」から、現場を軽く</h3>
+          <p class="p-voice">「効率化したい気持ちはあるが、診療の合間では手が回らない」</p>
+          <p class="body">予約管理や電子カルテのデジタル化、業務フローの見直しは、必要だと分かっていても後回しになりがちです。医療DX推進支援では、システム会社との交渉や導入の進捗確認といった煩雑な業務も代行し、各部署の業務設計と合わせて、現場で回る効率化を進めます。</p>
+        </article>
+
+        <article class="persona">
+          <p class="p-for">院長の方へ ― 集患・広報で悩んでいる</p>
+          <h3>良い診療を、必要な患者さんに届けるために</h3>
+          <p class="p-voice">「診療には自信があるのに、知ってもらう手段がない」</p>
+          <p class="body">広報は、人事・経理と並ぶ大切な運営業務の一つです。ROOTSは広報業務の支援・代行を通じて、クリニックの取り組みを発信していく体制づくりをサポートします。自由診療の設計・導入支援と組み合わせたご相談も可能です。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ 3. サービス ============ -->
   <section class="services" aria-labelledby="services-h">
     <div class="wrap">
@@ -398,6 +472,88 @@
           <span class="tag">開業医の税務顧問</span>
           <span class="tag">勤務医の確定申告</span>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 3.5 支援が入ると（目指す姿） ============ -->
+  <section class="change" aria-labelledby="change-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">事務長代行の先にある姿</p>
+        <h2 id="change-h">支援が入ると、現場はどう変わるのか</h2>
+        <p class="sec-lead">事務長代行・補佐の支援を通じて目指す、現場の姿です。今の状態と見比べながらご覧ください。</p>
+      </div>
+
+      <div class="ba-grid">
+        <div class="ba">
+          <div class="ba-box">
+            <p class="ba-label">今の状態</p>
+            <h3>院長の時間</h3>
+            <p>診療の合間や診療後に、事務処理や調整ごとが積み上がっていく。</p>
+          </div>
+          <div class="ba-arrow" aria-hidden="true">→</div>
+          <div class="ba-box after">
+            <p class="ba-label">目指す姿</p>
+            <h3>院長の時間</h3>
+            <p>運営業務を任せられる体制ができ、診療と経営の判断に集中しやすくなります。</p>
+          </div>
+        </div>
+
+        <div class="ba">
+          <div class="ba-box">
+            <p class="ba-label">今の状態</p>
+            <h3>事務方の体制</h3>
+            <p>業務が特定の一人に集中し、属人化している。休みも取りにくい。</p>
+          </div>
+          <div class="ba-arrow" aria-hidden="true">→</div>
+          <div class="ba-box after">
+            <p class="ba-label">目指す姿</p>
+            <h3>事務方の体制</h3>
+            <p>業務を設計し分担できる形に整え、補佐が入ることで、一人に依存しない体制を目指します。</p>
+          </div>
+        </div>
+
+        <div class="ba">
+          <div class="ba-box">
+            <p class="ba-label">今の状態</p>
+            <h3>日々の運営</h3>
+            <p>目の前の対応に追われ、計画的に進めたい取り組みが後回しになっている。</p>
+          </div>
+          <div class="ba-arrow" aria-hidden="true">→</div>
+          <div class="ba-box after">
+            <p class="ba-label">目指す姿</p>
+            <h3>日々の運営</h3>
+            <p>事業計画の策定から進めることで、やるべきことと優先順位が明確になります。</p>
+          </div>
+        </div>
+
+        <div class="ba">
+          <div class="ba-box">
+            <p class="ba-label">今の状態</p>
+            <h3>新しい取り組み</h3>
+            <p>自由診療の導入やDX化に興味はあるが、進める人がいない。</p>
+          </div>
+          <div class="ba-arrow" aria-hidden="true">→</div>
+          <div class="ba-box after">
+            <p class="ba-label">目指す姿</p>
+            <h3>新しい取り組み</h3>
+            <p>設計・導入の進行を担う存在ができ、取り組みを前に進めやすくなります。</p>
+          </div>
+        </div>
+      </div>
+
+      <p class="change-note">※ 支援内容や進め方は、クリニックの状況をお聞きしたうえでご提案します。</p>
+    </div>
+  </section>
+
+  <!-- ============ 3.6 中間CTA ============ -->
+  <section class="mid-cta" aria-labelledby="midcta-h">
+    <div class="wrap">
+      <div class="box">
+        <h2 id="midcta-h">まずは、現在の体制のお悩みをお聞かせください</h2>
+        <p>事務長代行・補佐の進め方は、クリニックの状況によって異なります。状況をお聞きしたうえで、現場で回る具体策をご提案します。</p>
+        <a class="btn" href="https://rts-inc.jp/contact/">お問い合わせ・ご相談はこちら <span class="arrow" aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>
@@ -470,6 +626,26 @@
         <details class="faq">
           <summary><span class="q" aria-hidden="true">Q</span>問い合わせをしたら、いつ返信がもらえますか？<span class="chev" aria-hidden="true">⌄</span></summary>
           <div class="a"><p>お問い合わせには、3営業日以内に返信いたします。相談だけでも構いませんので、お気軽にお問い合わせください。</p></div>
+        </details>
+
+        <details class="faq">
+          <summary><span class="q" aria-hidden="true">Q</span>事務長が在籍していますが、補佐だけでもお願いできますか？<span class="chev" aria-hidden="true">⌄</span></summary>
+          <div class="a"><p>はい。ROOTSでは事務長代行だけでなく、在籍する事務長の業務を支える「補佐」としての支援も行っています。業務の一部からでもご相談いただけます。具体的な進め方は、現在の体制をお聞きしたうえでご提案します。</p></div>
+        </details>
+
+        <details class="faq">
+          <summary><span class="q" aria-hidden="true">Q</span>集患や広報の相談もできますか？<span class="chev" aria-hidden="true">⌄</span></summary>
+          <div class="a"><p>はい。広報は、人事・経理と並ぶ運営業務の一つとして、支援・代行の対象です。クリニックの取り組みを発信していく体制づくりをサポートします。自由診療の設計・導入支援と合わせたご相談も可能です。</p></div>
+        </details>
+
+        <details class="faq">
+          <summary><span class="q" aria-hidden="true">Q</span>業務効率化や医療DXは、どこまでお願いできますか？<span class="chev" aria-hidden="true">⌄</span></summary>
+          <div class="a"><p>予約管理や電子カルテのデジタル化、オンライン診療の構築の支援に加え、システム会社との交渉や導入時の進捗確認など、煩雑な業務の代行も行っています。各部署の業務設計と合わせてご提案します。</p></div>
+        </details>
+
+        <details class="faq">
+          <summary><span class="q" aria-hidden="true">Q</span>開業前の段階でも相談できますか？<span class="chev" aria-hidden="true">⌄</span></summary>
+          <div class="a"><p>はい。クリニック開業支援も行っており、開業前の段階からご相談いただけます。医業継承・M&amp;A支援、開業医の税務顧問、勤務医の確定申告についても取り扱っています。</p></div>
         </details>
       </div>
     </div>
