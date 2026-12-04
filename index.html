@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="ROOTS株式会社はクリニック専門の事務長代行会社です。事務長代行・補佐、自由診療の設計・導入支援、医療DX推進支援で、院長・事務長の運営業務をサポートします。" />
+<link rel="icon" href="data:," />
+<title>クリニック専門 事務長代行｜ROOTS株式会社</title>
+<style>
+  :root{
+    --green:#3a9e4f;
+    --green-dark:#2c7d3e;
+    --green-deep:#1f5c2d;
+    --green-soft:#eaf5ec;
+    --green-soft-2:#f3f8f4;
+    --navy:#16283d;
+    --navy-2:#1e3a56;
+    --ink:#1c2b33;
+    --muted:#5c6d76;
+    --line:#dce6dd;
+    --bg:#ffffff;
+    --surface:#ffffff;
+    --radius:14px;
+    --max:1060px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --green:#4cb763;
+      --green-dark:#3a9e4f;
+      --green-deep:#8fd19c;
+      --green-soft:#1a2e20;
+      --green-soft-2:#14231a;
+      --navy:#e8eef4;
+      --navy-2:#cdd9e6;
+      --ink:#e9f0ea;
+      --muted:#a7b5ab;
+      --line:#2a3d2f;
+      --bg:#0f1712;
+      --surface:#16211a;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic UI","Yu Gothic",Meiryo,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    font-size:16px;
+    line-height:1.85;
+    -webkit-font-smoothing:antialiased;
+    padding-bottom:76px;
+  }
+  @media (min-width:760px){ body{padding-bottom:0} }
+  a{color:inherit}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+  @media (min-width:760px){ .wrap{padding:0 32px} }
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    min-height:56px;padding:14px 28px;
+    background:var(--green);color:#fff !important;
+    font-weight:700;font-size:16.5px;line-height:1.4;text-decoration:none;
+    border-radius:999px;border:1px solid var(--green);
+    transition:background .15s ease, transform .15s ease;
+    text-align:center;
+  }
+  .btn:hover{background:var(--green-dark);border-color:var(--green-dark)}
+  .btn:active{transform:translateY(1px)}
+  .btn:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+  .btn .arrow{font-weight:700}
+  .btn-white{background:#fff;color:var(--green-deep) !important;border-color:#fff}
+  .btn-white:hover{background:#eef6ef;border-color:#eef6ef}
+  .btn-block{width:100%}
+  @media (min-width:560px){ .btn-block{width:auto} }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    background:var(--green-soft-2);
+    border-bottom:1px solid var(--line);
+    overflow:hidden;
+  }
+  .hero-inner{padding:34px 0 44px}
+  @media (min-width:760px){ .hero-inner{padding:56px 0 64px} }
+  .brandline{
+    display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+    margin-bottom:34px;
+  }
+  .mark{
+    width:38px;height:38px;flex:0 0 38px;border-radius:9px;
+    background:var(--green);color:#fff;
+    display:grid;place-items:center;
+    font-weight:800;font-size:20px;letter-spacing:.02em;line-height:1;
+  }
+  .brand-name{font-weight:800;font-size:17px;letter-spacing:.06em;color:var(--navy);line-height:1.3}
+  .brand-sub{font-size:12.5px;color:var(--muted);line-height:1.4;letter-spacing:.04em}
+  .hero-tag{
+    display:inline-block;
+    background:var(--surface);border:1px solid var(--line);
+    color:var(--green-deep);
+    font-size:13px;font-weight:700;letter-spacing:.06em;
+    padding:6px 14px;border-radius:999px;margin-bottom:20px;
+  }
+  h1{
+    margin:0 0 18px;
+    font-size:32px;line-height:1.45;font-weight:800;letter-spacing:.01em;color:var(--navy);
+  }
+  h1 .g{color:var(--green-dark)}
+  @media (min-width:760px){ h1{font-size:46px;line-height:1.4} }
+  .hero-lead{
+    margin:0 0 28px;font-size:16.5px;line-height:1.9;color:var(--ink);max-width:640px;
+  }
+  @media (min-width:760px){ .hero-lead{font-size:17.5px} }
+  .hero-cta-note{margin:12px 0 0;font-size:13.5px;color:var(--muted)}
+  .hero-points{
+    list-style:none;margin:34px 0 0;padding:22px 0 0;
+    border-top:1px solid var(--line);
+    display:grid;gap:12px;
+  }
+  @media (min-width:760px){ .hero-points{grid-template-columns:repeat(3,1fr);gap:20px} }
+  .hero-points li{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;font-weight:700;color:var(--navy);line-height:1.6}
+  .hero-points .num{
+    flex:0 0 auto;width:26px;height:26px;border-radius:50%;
+    background:var(--green);color:#fff;display:grid;place-items:center;
+    font-size:13px;font-weight:800;margin-top:2px;
+  }
+
+  /* ---------- Sections ---------- */
+  section{padding:52px 0}
+  @media (min-width:760px){ section{padding:72px 0} }
+  .sec-head{margin-bottom:28px;max-width:680px}
+  @media (min-width:760px){ .sec-head{margin-bottom:36px} }
+  .sec-label{
+    font-size:13px;font-weight:800;letter-spacing:.14em;color:var(--green-dark);
+    margin:0 0 10px;text-transform:none;
+  }
+  h2{margin:0 0 12px;font-size:25px;line-height:1.5;font-weight:800;color:var(--navy)}
+  @media (min-width:760px){ h2{font-size:31px} }
+  .sec-lead{margin:0;color:var(--muted);font-size:15.5px}
+
+  /* Concerns */
+  .concerns{background:var(--bg)}
+  .concern-grid{display:grid;gap:14px}
+  @media (min-width:760px){ .concern-grid{grid-template-columns:1fr 1fr;gap:16px} }
+  .concern{
+    display:flex;gap:14px;align-items:flex-start;
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:20px;
+  }
+  .concern .check{
+    flex:0 0 auto;width:28px;height:28px;border-radius:8px;
+    background:var(--green-soft);color:var(--green-dark);
+    display:grid;place-items:center;font-weight:800;font-size:15px;margin-top:2px;
+  }
+  .concern h3{margin:0 0 6px;font-size:16.5px;line-height:1.6;color:var(--navy)}
+  .concern p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.8}
+  .concern-note{
+    margin:22px 0 0;padding:18px 20px;border-radius:var(--radius);
+    background:var(--green-soft);color:var(--green-deep);
+    font-size:15px;font-weight:700;line-height:1.8;
+  }
+  @media (prefers-color-scheme: dark){ .concern-note{color:var(--ink)} }
+
+  /* Services */
+  .services{background:var(--green-soft-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .svc-grid{display:grid;gap:16px}
+  @media (min-width:860px){ .svc-grid{grid-template-columns:repeat(3,1fr);gap:18px} }
+  .svc{
+    background:var(--surface);border:1px solid var(--line);border-radius:16px;
+    padding:26px 22px;display:flex;flex-direction:column;
+  }
+  .svc .svc-no{
+    font-size:13px;font-weight:800;letter-spacing:.12em;color:var(--green-dark);margin:0 0 12px;
+  }
+  .svc h3{margin:0 0 12px;font-size:19px;line-height:1.55;color:var(--navy)}
+  .svc p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.85}
+  .svc ul{list-style:none;margin:16px 0 0;padding:14px 0 0;border-top:1px solid var(--line);display:grid;gap:8px}
+  .svc ul li{font-size:14px;font-weight:700;color:var(--navy);padding-left:18px;position:relative;line-height:1.6}
+  .svc ul li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--green)}
+  .other{
+    margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;
+  }
+  .other h3{margin:0 0 6px;font-size:16px;color:var(--navy)}
+  .other p{margin:0 0 14px;font-size:14px;color:var(--muted)}
+  .tags{display:flex;flex-wrap:wrap;gap:8px}
+  .tag{
+    display:inline-flex;align-items:center;min-height:36px;
+    padding:6px 14px;border-radius:999px;
+    background:var(--green-soft);color:var(--green-deep);
+    font-size:13.5px;font-weight:700;
+  }
+  @media (prefers-color-scheme: dark){ .tag{color:var(--ink)} }
+
+  /* Approach */
+  .voices{display:grid;gap:12px;margin-bottom:30px}
+  @media (min-width:760px){ .voices{grid-template-columns:repeat(3,1fr);gap:16px} }
+  .voice{
+    border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:var(--surface);
+    font-size:16px;font-weight:700;color:var(--navy);line-height:1.7;margin:0;
+  }
+  .voice span{display:block;font-size:12.5px;font-weight:700;color:var(--green-dark);letter-spacing:.08em;margin-bottom:8px}
+  .steps{display:grid;gap:0;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  .step{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:22px;background:var(--surface)}
+  .step + .step{border-top:1px solid var(--line)}
+  .step .n{
+    width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;
+    display:grid;place-items:center;font-weight:800;font-size:16px;
+  }
+  @media (prefers-color-scheme: dark){ .step .n{background:var(--green);color:#fff} }
+  .step h3{margin:2px 0 6px;font-size:16.5px;color:var(--navy)}
+  .step p{margin:0;font-size:14.5px;color:var(--muted)}
+
+  /* FAQ */
+  .faq-sec{background:var(--green-soft-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .faq-list{display:grid;gap:12px}
+  details.faq{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  }
+  details.faq summary{
+    list-style:none;cursor:pointer;
+    display:flex;align-items:center;gap:12px;
+    min-height:56px;padding:16px 18px;
+    font-weight:700;font-size:15.5px;color:var(--navy);line-height:1.6;
+  }
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary .q{
+    flex:0 0 auto;width:28px;height:28px;border-radius:50%;
+    background:var(--green);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:800;
+  }
+  details.faq summary .chev{margin-left:auto;flex:0 0 auto;color:var(--green-dark);font-size:18px;line-height:1;transition:transform .15s ease}
+  details.faq[open ] summary .chev{transform:rotate(180deg)}
+  details.faq .a{padding:0 18px 18px 58px;font-size:14.5px;color:var(--muted)}
+  details.faq .a p{margin:0}
+  @media (max-width:480px){ details.faq .a{padding-left:18px} }
+
+  /* Final CTA */
+  .final{background:var(--navy);color:#fff}
+  @media (prefers-color-scheme: dark){ .final{background:#1a2e20} }
+  .final .wrap{text-align:center}
+  .final h2{color:#fff;margin-bottom:14px}
+  .final p{margin:0 auto 28px;max-width:560px;color:#d7e2ec;font-size:15.5px}
+  @media (prefers-color-scheme: dark){ .final p{color:#cfe0d2} }
+  .final .reply{margin:16px 0 0;font-size:13.5px;color:#b9c9d8}
+  @media (prefers-color-scheme: dark){ .final .reply{color:#a7b5ab} }
+
+  footer{padding:28px 0 34px;background:var(--bg)}
+  .foot{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between}
+  .foot .fname{font-weight:800;letter-spacing:.05em;color:var(--navy);font-size:15px}
+  .foot .fdesc{font-size:13px;color:var(--muted)}
+  .foot a{font-size:13.5px;font-weight:700;color:var(--green-dark);text-decoration:none;display:inline-flex;align-items:center;min-height:36px}
+  .foot a:hover{text-decoration:underline}
+
+  /* Sticky mobile CTA */
+  .sticky-cta{
+    position:fixed;left:0;right:0;bottom:0;z-index:20;
+    background:var(--surface);border-top:1px solid var(--line);
+    padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+    box-shadow:0 -6px 20px rgba(22,40,61,.08);
+  }
+  .sticky-cta .btn{min-height:52px;width:100%;font-size:15.5px;padding:12px 16px}
+  @media (min-width:760px){ .sticky-cta{display:none} }
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *{transition:none !important}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ 1. ファーストビュー ============ -->
+<header class="hero">
+  <div class="wrap hero-inner">
+    <div class="brandline">
+      <div class="mark" aria-hidden="true">R</div>
+      <div>
+        <div class="brand-name">ROOTS株式会社</div>
+        <div class="brand-sub">クリニック専門の事務長代行会社</div>
+      </div>
+    </div>
+
+    <p class="hero-tag">クリニックの院長・事務長の方へ</p>
+    <h1>診療に専念できる体制を、<br /><span class="g">事務長代行</span>で。</h1>
+    <p class="hero-lead">
+      ROOTS株式会社は、クリニック専門の事務長代行会社です。忙しい院長・事務長の業務を支援・代行し、事業計画の策定から人事・経理・広報、各部署の業務設計まで、多方面をサポートします。「もっと医療業務に専念したい」という想いを、カタチにするお手伝いをします。
+    </p>
+    <a class="btn btn-block" href="https://rts-inc.jp/contact/">お問い合わせ・ご相談はこちら <span class="arrow" aria-hidden="true">→</span></a>
+    <p class="hero-cta-note">お問い合わせには、3営業日以内に返信いたします。まずはお気軽にご相談ください。</p>
+
+    <ul class="hero-points">
+      <li><span class="num">1</span>事務長代行・補佐</li>
+      <li><span class="num">2</span>自由診療の設計・導入支援</li>
+      <li><span class="num">3</span>医療DX推進支援</li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <!-- ============ 2. 院長の悩み ============ -->
+  <section class="concerns" aria-labelledby="concerns-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">こんなお悩みはありませんか</p>
+        <h2 id="concerns-h">診療以外の業務に、<br />時間を取られていませんか</h2>
+        <p class="sec-lead">日々の運営業務が院長・事務長に集中し、本来注力したい医療業務や次の展開に手が回らない——クリニック運営でよく聞かれる課題です。</p>
+      </div>
+
+      <div class="concern-grid">
+        <div class="concern">
+          <div class="check" aria-hidden="true">✓</div>
+          <div>
+            <h3>事務・経営業務に追われている</h3>
+            <p>事業計画、人事、経理、広報、各部署の調整まで業務が多岐にわたり、診療の合間だけでは回しきれない。</p>
+          </div>
+        </div>
+        <div class="concern">
+          <div class="check" aria-hidden="true">✓</div>
+          <div>
+            <h3>事務長不在・兼務で負担が大きい</h3>
+            <p>運営を任せられる体制がなく、院長自身が事務長業務を兼務している。補佐してくれる存在がほしい。</p>
+          </div>
+        </div>
+        <div class="concern">
+          <div class="check" aria-hidden="true">✓</div>
+          <div>
+            <h3>自由診療を始めたいが、体制がない</h3>
+            <p>科目選定や価格設計、オンライン診療の導入、運用オペレーションまで、何から進めればよいか分からない。</p>
+          </div>
+        </div>
+        <div class="concern">
+          <div class="check" aria-hidden="true">✓</div>
+          <div>
+            <h3>DX化がなかなか進まない</h3>
+            <p>予約管理や電子カルテのデジタル化を進めたいが、システム会社との交渉や導入の進行管理に手が回らない。</p>
+          </div>
+        </div>
+      </div>
+
+      <p class="concern-note">その運営業務、ROOTSが支援・代行します。まずは現在の状況と課題をお聞かせください。</p>
+    </div>
+  </section>
+
+  <!-- ============ 3. サービス ============ -->
+  <section class="services" aria-labelledby="services-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">サービス</p>
+        <h2 id="services-h">クリニック運営を支える、3つの支援</h2>
+        <p class="sec-lead">事務長業務の代行・補佐を軸に、自由診療の設計・導入と医療DXの推進まで、クリニックの状況に合わせて支援します。</p>
+      </div>
+
+      <div class="svc-grid">
+        <article class="svc">
+          <p class="svc-no">SERVICE 01</p>
+          <h3>事務長代行・補佐</h3>
+          <p>忙しい院長や事務長の業務を支援・代行します。事業計画の策定から、人事・経理・広報、各部署の業務設計まで多方面をサポートし、日々の運営を支えます。</p>
+          <ul>
+            <li>事業計画の策定</li>
+            <li>人事・経理・広報</li>
+            <li>各部署の業務設計</li>
+          </ul>
+        </article>
+
+        <article class="svc">
+          <p class="svc-no">SERVICE 02</p>
+          <h3>自由診療の設計・導入支援</h3>
+          <p>科目選定、価格設計、オンライン診療導入、運用オペレーションまでを支援し、「無理なく続く自由診療モデル」を設計します。大きな投資や複雑な仕組みは不要で、今の体制を大きく変えずに経営バランスを整える選択肢をご提案します。</p>
+          <ul>
+            <li>科目選定・価格設計</li>
+            <li>オンライン診療導入</li>
+            <li>運用オペレーション設計</li>
+          </ul>
+        </article>
+
+        <article class="svc">
+          <p class="svc-no">SERVICE 03</p>
+          <h3>医療DX推進支援</h3>
+          <p>予約管理や電子カルテのデジタル化、オンライン診療の構築を支援します。システム会社との交渉や導入時の進捗確認など、煩雑な業務も代行します。</p>
+          <ul>
+            <li>予約管理・電子カルテのデジタル化</li>
+            <li>オンライン診療の構築</li>
+            <li>システム会社との交渉・進捗確認</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="other">
+        <h3>その他の支援</h3>
+        <p>開業前から事業の節目まで、クリニック経営の各段階でご相談いただけます。</p>
+        <div class="tags">
+          <span class="tag">クリニック開業支援</span>
+          <span class="tag">医業継承・M&amp;A支援</span>
+          <span class="tag">開業医の税務顧問</span>
+          <span class="tag">勤務医の確定申告</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 4. ROOTSの進め方・姿勢 ============ -->
+  <section aria-labelledby="approach-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">ROOTSの姿勢</p>
+        <h2 id="approach-h">想いをカタチにする、現場に入る支援</h2>
+        <p class="sec-lead">ROOTSが大切にしているのは、院長・事務長の想いに寄り添い、「現場で回る・売上につながる」具体策を提供することです。計画づくりで終わらせず、現場実務に入って支援します。</p>
+      </div>
+
+      <div class="voices">
+        <p class="voice"><span>想い 01</span>「もっと医療業務に専念したい」</p>
+        <p class="voice"><span>想い 02</span>「そろそろ、次の展開も考えたい」</p>
+        <p class="voice"><span>想い 03</span>「運営のサポートをしてほしい」</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <div class="n" aria-hidden="true">1</div>
+          <div>
+            <h3>まずは状況をお聞きします</h3>
+            <p>現在の運営体制や、院長・事務長が抱えている業務、進めたい取り組みについてお聞かせください。お問い合わせフォームからご相談いただけます。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="n" aria-hidden="true">2</div>
+          <div>
+            <h3>現場で回る具体策をご提案します</h3>
+            <p>クリニックの状況に合わせて、事務長代行・補佐、自由診療の設計・導入、医療DX推進など、実行できる形の具体策をご提案します。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="n" aria-hidden="true">3</div>
+          <div>
+            <h3>現場実務に入って支援します</h3>
+            <p>ご提案した内容は、現場の実務に入りながら進めます。今の体制を大きく変えずに進められる進め方を大切にします。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 5. FAQ ============ -->
+  <section class="faq-sec" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">よくあるご質問</p>
+        <h2 id="faq-h">お問い合わせの前に</h2>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq">
+          <summary><span class="q" aria-hidden="true">Q</span>事務長代行では、どのような業務をお願いできますか？<span class="chev" aria-hidden="true">⌄</span></summary>
+          <div class="a"><p>事業計画の策定から、人事・経理・広報、各部署の業務設計まで、多方面の業務を支援・代行します。具体的な対応範囲は、クリニックの状況をお聞きしたうえでご提案します。まずはお問い合わせフォームからご相談ください。</p></div>
+        </details>
+
+        <details class="faq">
+          <summary><span class="q" aria-hidden="true">Q</span>自由診療の導入や医療DXだけの相談もできますか？<span class="chev" aria-hidden="true">⌄</span></summary>
+          <div class="a"><p>はい。自由診療の設計・導入支援（科目選定、価格設計、オンライン診療導入、運用オペレーション）や、医療DX推進支援（予約管理・電子カルテのデジタル化、オンライン診療の構築）だけのご相談も可能です。その他、クリニック開業支援、医業継承・M&amp;A支援、開業医の税務顧問、勤務医の確定申告についてもご相談いただけます。</p></div>
+        </details>
+
+        <details class="faq">
+          <summary><span class="q" aria-hidden="true">Q</span>料金はどのくらいかかりますか？<span class="chev" aria-hidden="true">⌄</span></summary>
+          <div class="a"><p>料金は、支援内容や体制によって異なります。具体的な内容をお聞きしたうえでご案内しますので、まずはお問い合わせフォームからご相談ください。</p></div>
+        </details>
+
+        <details class="faq">
+          <summary><span class="q" aria-hidden="true">Q</span>問い合わせをしたら、いつ返信がもらえますか？<span class="chev" aria-hidden="true">⌄</span></summary>
+          <div class="a"><p>お問い合わせには、3営業日以内に返信いたします。相談だけでも構いませんので、お気軽にお問い合わせください。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 6. 最終CTA ============ -->
+  <section class="final" aria-labelledby="final-h">
+    <div class="wrap">
+      <h2 id="final-h">運営の負担を、ひとりで抱え込まないために。</h2>
+      <p>事務長業務の代行・補佐から、自由診療の設計・導入、医療DXの推進まで。クリニックの状況に合わせた支援をご提案します。まずは現在の課題をお聞かせください。</p>
+      <a class="btn btn-white" href="https://rts-inc.jp/contact/">お問い合わせフォームへ <span class="arrow" aria-hidden="true">→</span></a>
+      <p class="reply">お問い合わせには、3営業日以内に返信いたします。</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <div class="fname">ROOTS株式会社</div>
+      <div class="fdesc">クリニック専門の事務長代行会社</div>
+    </div>
+    <a href="https://rts-inc.jp/contact/">お問い合わせはこちら →</a>
+  </div>
+</footer>
+
+<div class="sticky-cta">
+  <a class="btn" href="https://rts-inc.jp/contact/">お問い合わせ・ご相談はこちら <span class="arrow" aria-hidden="true">→</span></a>
+</div>
+
+</body>
+</html>
